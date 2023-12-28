@@ -142,7 +142,6 @@ _TeamCity*
 *.coveragexml
 
 # Visual Studio Code
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -379,3 +378,4 @@ InteropTests/NativeTests/out
 # Normally do not want to pick up changes in the scratch project, this will ignore files that aren't already tracked.
 # 'git update-index --assume-unchanged <filename>' will allow ignoring changes for tracked files.
 **/ScratchProject/
+config.bat
